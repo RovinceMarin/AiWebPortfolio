@@ -1,0 +1,33 @@
+.blob-outer-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none; /* so they don't block clicks */
+    z-index: 0;
+}
+
+.blob {
+    position: fixed; /* fixed position so it stays on screen */
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: conic-gradient(from 0deg, #08f, #f60, #bbffa1, #4c00ff, #ab2666, #09f);
+    filter: blur(80px);
+    opacity: 0.6;
+    animation: spinBlob linear infinite;
+}
+
+/* Different positions & animation speeds */
+.blob:nth-child(1) { top: 10%; left: 20%; animation-duration: 12s; }
+.blob:nth-child(2) { top: 30%; left: 70%; animation-duration: 9s; }
+.blob:nth-child(3) { top: 60%; left: 25%; animation-duration: 15s; }
+.blob:nth-child(4) { top: 50%; left: 50%; animation-duration: 10s; }
+.blob:nth-child(5) { top: 75%; left: 80%; animation-duration: 14s; }
+
+@keyframes spinBlob {
+    0% { transform: rotate(0deg) scale(1); }
+    50% { transform: rotate(180deg) scale(1.05); }
+    100% { transform: rotate(360deg) scale(1); }
+}

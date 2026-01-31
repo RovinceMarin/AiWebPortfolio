@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;       /* vertical center */
+    justify-content: center;   /* horizontal center */
+    padding: 80px;
+    flex-direction: column;    /* stack content vertically */
+    text-align: center;        /* center text inside hero */
+}
+
+
+.hero {
+    max-width: 900px;
+}
+
+.greeting {
+    opacity: 0.85;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+
+/* Input pill */
+.prompt-box {
+    background: #1c1c1c;
+    border-radius: 999px;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    max-width: 720px;
+    box-shadow: 0 20px 50px rgba(0,0,0,.8);
+}
+
+.prompt-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+}
+
+.prompt-box input:focus {
+    outline: none;
+}
+
+.prompt-actions {
+    display: flex;
+    gap: 16px;
+    opacity: 0.7;
+}
+
+.prompt-actions .right {
+    margin-left: auto;
+}
+
+/* Suggestions */
+.suggestions {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+.suggestions button {
+    background: #141414;
+    border: none;
+    color: #e0e0e0;
+    padding: 10px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+.suggestions button:hover {
+    background: #1f1f1f;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .home {
+        padding: 32px;
+    }
+
+    .prompt-box {
+        width: 100%;
+    }
+}
+
+
+.send-btn {
+    cursor: pointer;
+    font-size: 20px;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.send-btn:hover {
+    transform: scale(1.2);
+    color: #00e1ff;
+}
+
+
+/* Chat Bubbles */
+
+.chat-container {
+    max-width: 720px;
+    margin: 24px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: 300px;
+    overflow-y: auto;
+    padding-right: 8px;
+    max-height: 300px;
+    transition: max-height 0.5s ease;
+
+    /* Hide scrollbar */
+    scrollbar-width: none; /* Firefox */
+}
+.chat-container::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+}
+
+.chat-bubble {
+    padding: 12px 16px;
+    border-radius: 20px;
+    max-width: 80%;
+    word-wrap: break-word;
+    font-size: 15px;
+}
+
+.user-message {
+    background-color: #00e1ff;
+    color: #000;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+}
+
+
+.ai-message {
+    background-color: #141414; /* dark card */
+    color: #fff;               /* text white */
+    align-self: flex-start;    /* left-aligned */
+    border-bottom-left-radius: 12px; /* smooth corners */
+    white-space: pre-line;     /* preserves line breaks */
+    line-height: 1.6;          /* readable */
+    padding: 14px 18px;        /* spacing */
+    font-size: 15px;           
+    text-align: left;          /* clean left alignment */
+    max-width: 90%;            /* prevents overflow */
+    border-radius: 12px;       /* rounded all corners */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3); /* subtle depth */
+}
+
+.ai-message img.icon {
+    filter: brightness(0) invert(1);
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+}
+
+.ai-message img.profile {
+    filter: brightness(1) contrast(1) saturate(1); /* subtle enhancement */
+    border-radius: 50%;
+    border: 2px solid #00e1ff;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+.ai-message img.profile-2 {
+    width: 200px;          /* bigger */
+    height: 200px;
+    max-width: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    filter: none;         
+}

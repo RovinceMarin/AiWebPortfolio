@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="aichat.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="blob-outer-container">
+        <div class="blob-inner-container">
+            <div class="blob"></div>
+            <div class="blob"></div>
+            <div class="blob"></div>
+            <div class="blob"></div>
+            <div class="blob"></div>
+        </div>
+    </div>
+
+    <div class="home">
+        <div class="hero">
+
+            <p class="greeting">✨ Hello, I am Rovince.</p>
+
+            <h1 id="hero-title">Where should we start?</h1>
+
+            <!-- Chat Container -->
+            <div class="chat-container" id="chat-container"></div>
+
+            <!-- Input box -->
+            <div class="prompt-box">
+                <input type="text" placeholder="Ask My AI..." id="user-input" />
+                <div class="prompt-actions">
+                    <span class="send-btn" id="send-btn"><i class="fa-solid fa-paper-plane"></i></span>
+                </div>
+            </div>
+
+
+            <div class="suggestions">
+                <button>🍌 About Me</button>
+                <button>💼 Work Experience</button>
+                <button>⚙️ Projects</button>
+                <button>🧑🏻‍💻 Expertise</button>
+                <button>☎️ Contact</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="send.js"></script>
+    <script src="dynamic.js"></script>
+
+
+</body>
+
+</html>
